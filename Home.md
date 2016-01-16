@@ -1,7 +1,5 @@
 ## Welcome to the SourceSeparation wiki!
 
-## More to come!
-
 
 ### How to use this package
 A simple example:
