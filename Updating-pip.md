@@ -18,7 +18,9 @@ The gist is to run setup.py to build a distribution locally, and then upload to 
 3. Next, you need to set up a ~./pypirc file that contains your credentials to log into the PyPI servers to upload. Set it up as specified in the above webpage.
 
 4. You then upload the package on the test server, to, well, uhh, test it. Run
+
         python setup.py register -r test
+
     If this doesn't work, check your ~./pypirc file. This registers nussl for the PyPI test server.
 
 5. Now, you have to "twine" it and upload it. You use those like so:
