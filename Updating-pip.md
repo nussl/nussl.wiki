@@ -27,7 +27,7 @@ The gist is to run setup.py to build a distribution locally, and then upload to 
 
         twine upload -r test dist/nussl-0.1.2*
 
-    _NOTE: Replace your current version number! Don't just copy and paste this!_ This uploads it to the test server. The new version should be visible at https://testpypi.python.org/pypi/nussl.
+    _NOTE: Replace your current version number! Don't just copy and paste this!_ If you don't have twine, you can pip install it. This uploads it to the test server. The new version should be visible at https://testpypi.python.org/pypi/nussl.
 
 6. Test that this works by running:
 
