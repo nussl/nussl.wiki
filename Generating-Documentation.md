@@ -22,6 +22,11 @@ The following steps will guide you through updating the documentation:
 2. Once all needed code is committed to the master branch, switch to the gh-pages branch 
 
         git checkout gh-pages
+
+3. Pull changes from master to the gh-pages branch
+
+        git pull origin/master
+
 3. Navigate to the documentation folder and generate the sphinx documents. 
 
         cd documentation
