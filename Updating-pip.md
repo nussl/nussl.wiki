@@ -7,7 +7,7 @@ Start at the "Let's Build Already!" header and go from there. This guide is a re
 
 The gist is to run setup.py to build a distribution locally, and then upload to the PyPI test server and then to the PyPI real server. setup.py is all ready to go, if you need to make changes (e.g., library requirements) the above website is a good resource.
 
-1. First you need to bump the version number locally. This is in nussl/__init__.py (not in version.py!). PyPI will yell at you if you try to upload a version with the same number.
+1. First you need to bump the version number locally. This is in nussl/\_\_init\_\_.py (not in version.py!). PyPI will yell at you if you try to upload a version with the same number.
 
 2. Then we build locally. To build the distribution locally, run 
 
