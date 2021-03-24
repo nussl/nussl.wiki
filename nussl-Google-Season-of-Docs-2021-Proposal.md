@@ -54,3 +54,8 @@ Nice to haves:
 | 10 T-shirts                                                                               | $200  | $9200         | For top contributors       |
 | Shipping for shirts                                                                       | $100  | $9300         | $10/shirt                  |
 | **TOTAL**                                                                                 |       | **$9300**     |                            |
+
+
+# Contact Information
+
+If you would like to get in touch, please email Ethan Manilow via `ethanm [at] u [dot] northwestern [dot] edu`.
